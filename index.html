@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxAuto - Welcome Back</title>
+    <!-- Google Fonts for typography -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- FontAwesome for the password visibility eye icon -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- External CSS link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <!-- Logo Header -->
+        <div class="logo-area">
+            <div class="logo-icon">Y</div>
+            <div class="logo-text">LuxAuto</div>
+        </div>
+
+        <h1>Welcome Back to<br>Your LuxAuto</h1>
+        <p class="subtitle">Access your car, control features, track performance,<br>and drive with total confidence.</p>
+
+        <!-- Login Form -->
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Phone/Email</label>
+                <div class="input-wrapper">
+                    <input type="text" id="username" placeholder="Phone/Email" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-wrapper">
+                    <input type="password" id="password" placeholder="Password" required>
+                    <i class="fa-solid fa-eye-slash toggle-password" id="togglePasswordBtn"></i>
+                </div>
+                <a href="#" class="forgot-link">Forgotten Password?</a>
+            </div>
+
+            <button type="submit" class="btn-submit">Sign In</button>
+            
+            <div id="messageBox" class="message-box"></div>
+        </form>
+
+        <div class="divider">or</div>
+
+        <!-- Social Icons Using Local Image Assets -->
+        <div class="social-group">
+            <div class="social-btn">
+                <img src="apple.png" alt="Apple Sign In" loading="lazy">
+            </div>
+            <div class="social-btn">
+                <img src="google.png" alt="Google Sign In" loading="lazy">
+            </div>
+            <div class="social-btn">
+                <img src="facebook.png" alt="Facebook Sign In" loading="lazy">
+            </div>
+        </div>
+
+        <div class="footer-text">
+            Don't have an account?<a href="#">Sign Up</a>
+        </div>
+    </div>
+
+    <!-- External JavaScript link -->
+    <script src="script.js"></script>
+</body>
+</html>
